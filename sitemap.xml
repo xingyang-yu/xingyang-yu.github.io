@@ -12,4 +12,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://xingyangyu.com/3d-gravity/</loc>
+  </url>
+  <url>
+    <loc>https://xingyangyu.com/3d-gravity/notebook.html</loc>
+  </url>
 </urlset>
